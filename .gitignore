@@ -1,0 +1,34 @@
+# Ignore datasets
+data/
+*.tar.gz
+*.zip
+*.rar
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+env/
+venv/
+.venv/
+
+# Ignore model weights and outputs
+*.h5
+*.hdf5
+*.pkl
+*.ckpt
+*.pt
+*.pth
+
+# Ignore logs
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
